@@ -33,7 +33,7 @@ SendViewController
 ​
 ## Other
 [Any other frameworks / things we will need? Helpers? Services?]
-an api. other->unknown
+I need an email api to be able to send the results from the user to the hospital.
 
 # Weekly Milestone
 Tasks (without timeline)-
@@ -42,23 +42,24 @@ Create an app where the patient is presented a single question at a time with 2 
 ## Week 4 - Usable Build
 [List of tasks needed to be complete before you can start user testing]
 - task 1- create storyboard
-- task 2- add buttons
-- task 3- add questions
+- task 2- add questions
+- task 3- add & connect buttons
 - task 4- add function to rotate through questions
-- task 5- record answers
-- task 6- send email
-- task 7- add timer
+- task 5- add link to email so that email can be sent
+- task 6- append answers to array to be called on by send function
+- task 7- send email using api
+- task 8- add timer
 ​
-## Week 5 - Finish Features
+## Week 5 - Finish Features - will be gone mon-wed
 [List of tasks to complete the implementation of features]
-- task 1
+- task 1- finish week 4 tasks for thurs/fri
 - task 2
 - task 3
 - [...]
 ​
 ## Week 6 - Polish
 [List of tasks needed to polish and ship to the app store]
-- task 1
-- task 2
-- task 3
-- [...]
+- task 1- test
+- task 2- debug
+- task 3- fix UI
+- task 4- try shipping
