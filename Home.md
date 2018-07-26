@@ -51,6 +51,7 @@ Create an app where the patient is presented a single question at a time with 2 
 - task 8- add timer
 ​- task 9- fix constraints and add dismiss function
 - task 10- figure out how to not be able to edit results
+- task 11- dismiss keyboard
 
 ## Week 5 - Finish Features - will be gone mon-wed
 [List of tasks to complete the implementation of features]
