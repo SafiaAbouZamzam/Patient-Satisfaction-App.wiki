@@ -49,7 +49,9 @@ Create an app where the patient is presented a single question at a time with 2 
 - task 6- append answers to array to be called on by send function
 - task 7- send email using api
 - task 8- add timer
-​
+​- task 9- fix constraints and add dismiss function
+- task 10- figure out how to not be able to edit results
+
 ## Week 5 - Finish Features - will be gone mon-wed
 [List of tasks to complete the implementation of features]
 - task 1- finish week 4 tasks for thurs/fri
